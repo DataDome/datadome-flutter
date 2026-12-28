@@ -1,3 +1,14 @@
+## 2.1.0 (2026-12-16)
+
+* Add support for Android Gradle Plugin (AGP) 9, including its built-in Kotlin support (requires Flutter 3.47+ and Kotlin 2.2.20+).
+* Keep support for AGP 8 with the Kotlin Gradle plugin (kotlin-android).
+
+### Requirements
+
+* AGP 8+
+* JDK 17+
+* Kotlin 1.9.0+
+
 ## 2.0.1 (2025-11-19)
 
 * Fix an issue on iOS where POST HTTP requests could be sent without the expected body when giving a `FlutterStandardTypedData` as the body
