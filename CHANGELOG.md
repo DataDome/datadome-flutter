@@ -1,7 +1,7 @@
-## 2.1.0 (2026-12-16)
+## 2.1.0 (2026-12-28)
 
-* Add support for Android Gradle Plugin (AGP) 9, including its built-in Kotlin support (requires Flutter 3.47+ and Kotlin 2.2.20+).
-* Keep support for AGP 8 with the Kotlin Gradle plugin (kotlin-android).
+* Add support for Android Gradle Plugin (AGP) 9, including its built-in Kotlin support (requires Flutter 3.47+ and Kotlin 2.2.20+)
+* Keep support for AGP 8 with the Kotlin Gradle plugin (kotlin-android)
 
 ### Requirements
 
